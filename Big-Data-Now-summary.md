@@ -1,3 +1,4 @@
+![book cover](http://covers.oreillystatic.com/images/0636920047926/cat.gif)
 # Introduction - Big Data's big ideas
 Companies that use data and analytics to drive decision making, continue to outperform their peers
 
